@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siyah</title>
+    <link rel="icon" type="image/png" href="avatar.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="noise"></div>
+    <div class="scanlines"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-dot"></div>
+
+    <!-- Unified Navigation Hub -->
+    <div class="nav-controls">
+        <button class="control-btn" id="theme-btn" aria-label="Toggle Theme"></button>
+        <div class="lang-dropdown">
+            <button class="control-btn lang-trigger" id="lang-current">
+                <img src="https://flagcdn.com/w40/tr.png" id="current-flag">
+                <span id="current-lang-name">TR</span>
+            </button>
+            <div class="lang-menu">
+                <div class="lang-item" data-lang="tr"><img src="https://flagcdn.com/w40/tr.png"> Türkçe</div>
+                <div class="lang-item" data-lang="en"><img src="https://flagcdn.com/w40/us.png"> English</div>
+                <div class="lang-item" data-lang="ru"><img src="https://flagcdn.com/w40/ru.png"> Русский</div>
+                <div class="lang-item" data-lang="fr"><img src="https://flagcdn.com/w40/fr.png"> Français</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Hub Tabs -->
+    <div class="tabs">
+        <div class="tab active" data-view="about"><span data-i18n="tab_about">Siyah | .dev</span></div>
+        <div class="tab" data-view="projects"><span data-i18n="tab_works">Systems.v11</span></div>
+        <div class="tab" data-view="contact"><span data-i18n="tab_contact">Connect.Hub</span></div>
+    </div>
+
+    <div class="container">
+        <!-- About Hub Section -->
+        <section id="view-about" class="view-section active">
+            <div class="god-tier-layout">
+                <div class="sticky-side">
+                    <div class="avatar-capsule"><img src="avatar.png" alt="Siyah" class="avatar-hero"></div>
+                </div>
+                <div class="main-side">
+                    <h1 class="prefix" data-i18n="hero_prefix" data-text="SELAM, BEN">Selam Ben </h1>
+                    <h2 class="hero-name" data-i18n="hero_name">Siyah</h2>
+                    <div class="bio-container">
+                        <p class="bio-p" data-i18n="about_description_main"></p>
+                        <p class="bio-p" data-i18n="about_description_details"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Hub Section -->
+        <section id="view-projects" class="view-section">
+            <div class="section-header">
+                <h1 class="prefix" data-i18n="projects_title" data-text="SYSTEMS HUB">SYSTEMS HUB</h1>
+                <p class="sub-prefix">SCANNING_NETWORK... [DATA_COMPILED]</p>
+            </div>
+            <div class="projects-grid" id="projects-container"></div>
+        </section>
+
+        <!-- Connect Hub Section -->
+        <section id="view-contact" class="view-section">
+            <div class="section-header">
+                <h1 class="prefix" data-i18n="connect_title" data-text="CONNECT HUB">CONNECT HUB</h1>
+                <p class="bio-p" data-i18n="connect_description" style="margin: 0 auto; min-height: 4rem;"></p>
+            </div>
+            <div class="contact-grid">
+                <a href="https://discord.gg/starhub" target="_blank">
+                    <div class="contact-card">
+                        <img src="discord.png" alt="Discord" class="contact-icon">
+                        <h3>DISCORD</h3>
+                    </div>
+                </a>
+                <a href="https://wa.me/12262715045" target="_blank">
+                    <div class="contact-card">
+                        <img src="whatsapp.png" alt="WhatsApp" class="contact-icon">
+                        <h3>WHATSAPP</h3>
+                    </div>
+                </a>
+                <a href="https://instagram.com/siyahxr" target="_blank">
+                    <div class="contact-card">
+                        <img src="instagram.png" alt="Instagram" class="contact-icon">
+                        <h3>INSTAGRAM</h3>
+                    </div>
+                </a>
+                <a href="https://github.com/siyahxr" target="_blank">
+                    <div class="contact-card">
+                        <img src="github.png" alt="GitHub" class="contact-icon">
+                        <h3>GITHUB</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Minimalist Unified Footer -->
+    <div class="branding-footer">
+        <div class="footer-left"></div> <!-- Removed ACCESS_LOG as requested -->
+        <div class="footer-links">
+            <a href="https://wa.me/12262715045" target="_blank" data-i18n="link_wa">WA</a>
+            <a href="https://instagram.com/siyahxr" target="_blank" data-i18n="link_ig">IG</a>
+            <a href="https://discord.gg/starhub" target="_blank" data-i18n="link_dc">DC</a>
+            <a href="https://github.com/siyahxr" target="_blank" data-i18n="link_gh">GH</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.kilocode/
+.DS_Store
